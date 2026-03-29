@@ -5,15 +5,15 @@ module.exports = {
     extend: {
       colors: {
         brand: {
-          bg: '#0f1410',
-          surface: '#171f18',
-          elevated: '#1f2a22',
-          line: '#2f3b32',
-          text: '#eef3ed',
-          muted: '#a7b4a8',
-          accent: '#c5a46d',
-          accentSoft: '#dbc094',
-          moss: '#7f946e',
+          bg: '#f4f0e8',
+          surface: '#fbf8f2',
+          elevated: '#f1ece2',
+          line: '#d8cebd',
+          text: '#2f342a',
+          muted: '#6f7665',
+          accent: '#b68b49',
+          accentSoft: '#cba86f',
+          moss: '#7f9470',
         },
       },
       fontFamily: {
@@ -21,25 +21,24 @@ module.exports = {
         display: ['Cormorant Garamond', 'Georgia', 'serif'],
       },
       boxShadow: {
-        glow: '0 20px 70px rgba(197, 164, 109, 0.18)',
-        card: '0 15px 35px rgba(0, 0, 0, 0.28)',
+        glow: '0 16px 48px rgba(182, 139, 73, 0.22)',
+        card: '0 12px 30px rgba(85, 74, 53, 0.14)',
       },
       keyframes: {
         rise: {
-          '0%': { opacity: '0', transform: 'translateY(14px)' },
+          '0%': { opacity: '0', transform: 'translateY(16px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
         shimmer: {
-          '0%, 100%': { opacity: '0.45' },
-          '50%': { opacity: '0.8' },
+          '0%, 100%': { opacity: '0.25' },
+          '50%': { opacity: '0.6' },
         },
       },
       animation: {
         rise: 'rise 0.7s ease-out both',
-        shimmer: 'shimmer 3.2s ease-in-out infinite',
+        shimmer: 'shimmer 3s ease-in-out infinite',
       },
     },
   },
   plugins: [],
 };
-

@@ -1,11 +1,12 @@
 # Land (React + TypeScript + Tailwind)
 
-Стартовый лендинг на `React + TypeScript + Tailwind CSS` с якорной навигацией и формой заявки.
+Лендинг на `React + TypeScript + Tailwind CSS` в светлой премиум-стилистике с коллажной подачей изображений.
 
 ## Что внутри
 
 - Vite для быстрой разработки
-- Sticky navbar + плавный скролл между секциями
+- Светлая палитра и премиальная типографика
+- Хаотичная (коллажная) сетка блоков и JPG-изображения
 - Форма заявки с клиентской валидацией (`name`, `phone`, `comment`, `consent`)
 - ESLint + TypeScript typecheck
 - Vitest + Testing Library для базовых тестов
@@ -29,13 +30,14 @@ npm run build
 ## Структура
 
 - `src/components/Navbar.tsx` - фиксированное меню с якорями
-- `src/components/Hero.tsx` - главный баннер с УТП
-- `src/components/Services.tsx` - список ландшафтных услуг
-- `src/components/USP.tsx` - преимущества компании
-- `src/components/Projects.tsx` - примеры стилистики проектов
-- `src/components/FAQ.tsx` - ответы на частые вопросы
+- `src/components/HeroCollage.tsx` - hero с фотоколлажем
+- `src/components/ServicesFlow.tsx` - блок услуг в шахматной подаче
+- `src/components/GalleryChaos.tsx` - хаотичная галерея референсов
+- `src/components/ProjectsMosaic.tsx` - примеры направлений проектов
+- `src/components/ProcessStrip.tsx` - этапы работы
 - `src/components/CTA.tsx` - форма заявки и валидация
 - `src/components/CTA.test.tsx` - тесты валидации и успешного submit
+- `public/images/**` - тематические JPG-файлы для блоков
 - `public/privacy.html` - политика конфиденциальности
 - `public/personal-data-consent.html` - согласие на обработку ПДн
 

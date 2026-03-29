@@ -9,8 +9,8 @@
   font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #eef3ed;
-  background-color: #0f1410;
+  color: #2f342a;
+  background-color: #f4f0e8;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -24,23 +24,32 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(circle at 10% -5%, rgba(197, 164, 109, 0.16), transparent 35%),
-    radial-gradient(circle at 95% 10%, rgba(127, 148, 110, 0.16), transparent 28%),
-    #0f1410;
+    radial-gradient(circle at 8% 4%, rgba(182, 139, 73, 0.2), transparent 35%),
+    radial-gradient(circle at 92% 10%, rgba(127, 148, 112, 0.23), transparent 30%),
+    linear-gradient(180deg, #f8f4ec 0%, #f4f0e8 48%, #f2ede4 100%);
 }
 
 .section-card {
-  @apply rounded-2xl border border-brand-line/90 bg-brand-surface/85 shadow-card backdrop-blur-sm transition duration-300;
+  @apply rounded-3xl border border-brand-line bg-brand-surface/95 shadow-card transition duration-300;
 }
 
 .section-card:hover {
-  @apply border-brand-accent/50;
+  @apply -translate-y-0.5 border-brand-accent/50;
 }
 
 .section-title {
-  @apply font-display text-3xl font-semibold leading-tight text-brand-text md:text-5xl;
+  @apply font-display text-4xl font-semibold leading-[1.05] tracking-tight text-brand-text md:text-6xl;
 }
 
 .section-subtitle {
-  @apply mt-3 max-w-3xl text-base text-brand-muted md:text-lg;
+  @apply mt-4 max-w-3xl text-base text-brand-muted md:text-lg;
+}
+
+.grain-overlay {
+  background-image: radial-gradient(rgba(47, 52, 42, 0.06) 0.6px, transparent 0.6px);
+  background-size: 8px 8px;
+}
+
+.photo-chaos {
+  @apply relative overflow-hidden rounded-3xl border border-brand-line/80 shadow-card;
 }
