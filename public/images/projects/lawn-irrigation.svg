@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Lawn and irrigation style">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#213020"/>
+      <stop offset="100%" stop-color="#121911"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="42" fill="url(#bg)"/>
+  <rect x="70" y="520" width="1060" height="120" rx="20" fill="#6f935f"/>
+  <rect x="70" y="450" width="1060" height="70" rx="18" fill="#85a96f"/>
+  <rect x="70" y="380" width="1060" height="70" rx="18" fill="#98bc7c"/>
+  <path d="M210 360 h780" stroke="#74b2c2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M350 350 q0 -110 80 -190" stroke="#8fc8d5" stroke-width="7" fill="none"/>
+  <path d="M600 350 q0 -120 0 -210" stroke="#8fc8d5" stroke-width="7" fill="none"/>
+  <path d="M850 350 q0 -110 -80 -190" stroke="#8fc8d5" stroke-width="7" fill="none"/>
+</svg>
+

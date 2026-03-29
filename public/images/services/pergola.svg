@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Pergola">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20251a"/>
+      <stop offset="100%" stop-color="#12140f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="42" fill="url(#bg)"/>
+  <rect x="90" y="510" width="1020" height="130" rx="20" fill="#58744f"/>
+  <rect x="260" y="240" width="680" height="36" rx="10" fill="#c7a878"/>
+  <rect x="300" y="276" width="600" height="20" rx="8" fill="#b49366"/>
+  <rect x="330" y="296" width="540" height="16" rx="7" fill="#9d8159"/>
+  <rect x="300" y="312" width="22" height="200" fill="#846a49"/>
+  <rect x="878" y="312" width="22" height="200" fill="#846a49"/>
+  <circle cx="190" cy="220" r="48" fill="#c7a878" opacity="0.75"/>
+</svg>
+

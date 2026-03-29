@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Landscape design">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b2f23"/>
+      <stop offset="100%" stop-color="#131510"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="42" fill="url(#bg)"/>
+  <rect x="140" y="130" width="920" height="500" rx="28" fill="#f1e4cb"/>
+  <path d="M220 230 h760" stroke="#b49a71" stroke-width="8"/>
+  <path d="M220 330 h760" stroke="#b49a71" stroke-width="8"/>
+  <path d="M220 430 h760" stroke="#b49a71" stroke-width="8"/>
+  <path d="M330 190 v380" stroke="#b49a71" stroke-width="8"/>
+  <path d="M530 190 v380" stroke="#b49a71" stroke-width="8"/>
+  <path d="M730 190 v380" stroke="#b49a71" stroke-width="8"/>
+  <path d="M930 190 v380" stroke="#b49a71" stroke-width="8"/>
+  <circle cx="410" cy="280" r="42" fill="#7b956a"/>
+  <rect x="620" y="360" width="180" height="100" rx="14" fill="#6b8460"/>
+</svg>
+

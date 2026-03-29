@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Paving">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c3028"/>
+      <stop offset="100%" stop-color="#141611"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="42" fill="url(#bg)"/>
+  <rect x="120" y="150" width="960" height="500" rx="30" fill="#8b7a5f"/>
+  <path d="M120 300 h960 M120 450 h960 M120 600 h960" stroke="#5f513e" stroke-width="10"/>
+  <path d="M280 150 v500 M520 150 v500 M760 150 v500 M1000 150 v500" stroke="#5f513e" stroke-width="10"/>
+  <rect x="450" y="300" width="300" height="150" rx="14" fill="#d2bb8f" opacity="0.55"/>
+</svg>
+

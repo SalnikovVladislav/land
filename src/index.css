@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #eef3ed;
+  background-color: #0f1410;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% -5%, rgba(197, 164, 109, 0.16), transparent 35%),
+    radial-gradient(circle at 95% 10%, rgba(127, 148, 110, 0.16), transparent 28%),
+    #0f1410;
+}
+
+.section-card {
+  @apply rounded-2xl border border-brand-line/90 bg-brand-surface/85 shadow-card backdrop-blur-sm transition duration-300;
+}
+
+.section-card:hover {
+  @apply border-brand-accent/50;
+}
+
+.section-title {
+  @apply font-display text-3xl font-semibold leading-tight text-brand-text md:text-5xl;
+}
+
+.section-subtitle {
+  @apply mt-3 max-w-3xl text-base text-brand-muted md:text-lg;
+}
