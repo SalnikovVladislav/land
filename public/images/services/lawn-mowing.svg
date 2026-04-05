@@ -1,0 +1,20 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Lawn mowing icon -->
+  <rect width="100" height="100" fill="#f0f2f5"/>
+  <rect width="100" height="100" fill="none" stroke="#85c225" stroke-width="2"/>
+
+  <!-- Grass blades -->
+  <g transform="translate(50, 50)">
+    <!-- Blade 1 -->
+    <path d="M 0,-20 Q -5,-10 -3,0 Q 0,5 3,0 Q 5,-10 0,-20" fill="#85c225"/>
+    <!-- Blade 2 -->
+    <path d="M 15,-15 Q 8,-5 10,5 Q 12,10 15,5 Q 18,-5 15,-15" fill="#6ba01f"/>
+    <!-- Blade 3 -->
+    <path d="M -15,-15 Q -22,-5 -20,5 Q -18,10 -15,5 Q -8,-5 -15,-15" fill="#6ba01f"/>
+    <!-- Blade 4 -->
+    <path d="M 12,8 Q 5,15 8,25 Q 10,30 13,25 Q 16,15 12,8" fill="#a8d452"/>
+    <!-- Blade 5 -->
+    <path d="M -12,8 Q -19,15 -16,25 Q -14,30 -11,25 Q -4,15 -12,8" fill="#a8d452"/>
+  </g>
+</svg>
+

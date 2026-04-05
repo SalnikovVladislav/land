@@ -5,15 +5,19 @@ module.exports = {
     extend: {
       colors: {
         brand: {
-          bg: '#0f1410',
-          surface: '#171f18',
-          elevated: '#1f2a22',
-          line: '#2f3b32',
-          text: '#eef3ed',
-          muted: '#a7b4a8',
-          accent: '#c5a46d',
-          accentSoft: '#dbc094',
-          moss: '#7f946e',
+          bg: '#fbfcf8',
+          surface: '#ffffff',
+          surfaceAlt: '#f7f8f3',
+          elevated: '#ffffff',
+          line: '#f1e3d1',
+          text: '#121212',
+          muted: '#5f6257',
+          accent: '#121212',
+          accentSoft: '#2a2a2a',
+          accentDark: '#000000',
+          blue: '#ff9f1a',
+          blueSoft: '#ffe4bf',
+          blueDark: '#211406',
         },
       },
       fontFamily: {
@@ -21,8 +25,9 @@ module.exports = {
         display: ['Cormorant Garamond', 'Georgia', 'serif'],
       },
       boxShadow: {
-        glow: '0 20px 70px rgba(197, 164, 109, 0.18)',
-        card: '0 15px 35px rgba(0, 0, 0, 0.28)',
+        soft: '0 10px 24px rgba(18, 18, 18, 0.08)',
+        glow: '0 22px 66px rgba(255, 159, 26, 0.24)',
+        card: '0 10px 28px rgba(18, 18, 18, 0.12), 0 14px 38px rgba(18, 18, 18, 0.08)',
       },
       keyframes: {
         rise: {

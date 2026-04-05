@@ -1,0 +1,35 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist monogram logo -->
+  <defs>
+    <linearGradient id="minimalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f2f5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#minimalGrad)"/>
+
+  <!-- Outer border -->
+  <rect width="200" height="200" fill="none" stroke="#85c225" stroke-width="3"/>
+
+  <!-- Inner design -->
+  <g transform="translate(100, 100)">
+    <!-- Letter "S" shaped design from landscape -->
+    <g>
+      <!-- Top curve -->
+      <path d="M -25,-35 Q -35,-20 -25,0" stroke="#85c225" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Bottom curve -->
+      <path d="M 25,-10 Q 15,5 25,35" stroke="#6ba01f" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Connecting element -->
+      <circle cx="0" cy="0" r="5" fill="#3498db" opacity="0.6"/>
+
+      <!-- Decorative accent -->
+      <line x1="-15" y1="-35" x2="15" y2="-35" stroke="#a8d452" stroke-width="2" opacity="0.7"/>
+      <line x1="-15" y1="35" x2="15" y2="35" stroke="#a8d452" stroke-width="2" opacity="0.7"/>
+    </g>
+  </g>
+</svg>
+

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Landscape design icon -->
+  <rect width="100" height="100" fill="#f0f2f5"/>
+  <rect width="100" height="100" fill="none" stroke="#85c225" stroke-width="2"/>
+
+  <g transform="translate(50, 50)">
+    <!-- Mountains -->
+    <polygon points="-25,10 -8,-15 8,5 25,-8 25,25 -25,25" fill="#85c225" opacity="0.7"/>
+    <polygon points="-25,10 -8,-15 8,5" fill="#6ba01f"/>
+    <polygon points="8,5 25,-8 15,25" fill="#6ba01f"/>
+
+    <!-- Water -->
+    <ellipse cx="-15" cy="15" rx="8" ry="5" fill="#3498db" opacity="0.5"/>
+
+    <!-- Trees -->
+    <g transform="translate(-18, -5)">
+      <rect x="-1" y="5" width="2" height="8" fill="#654321"/>
+      <polygon points="0,-3 -5,3 5,3" fill="#85c225"/>
+    </g>
+    <g transform="translate(12, 0)">
+      <rect x="-1" y="8" width="2" height="10" fill="#654321"/>
+      <polygon points="0,-2 -6,5 6,5" fill="#6ba01f"/>
+    </g>
+  </g>
+</svg>
+

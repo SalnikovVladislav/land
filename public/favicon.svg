@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Favicon каска">
+  <circle cx="32" cy="32" r="30" fill="#ff8c00" />
+  <path d="M16 37c0-9.5 7.7-17.2 17.2-17.2S50.4 27.5 50.4 37v2.2H16V37z" fill="#ffffff" />
+  <rect x="13" y="39" width="38" height="6" rx="3" fill="#ffffff" />
+  <rect x="29" y="23" width="6" height="8" rx="3" fill="#ff8c00" opacity="0.25" />
+</svg>
+

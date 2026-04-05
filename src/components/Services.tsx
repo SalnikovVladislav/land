@@ -71,7 +71,7 @@ function Services() {
               src={service.image}
               alt={service.alt}
               loading="lazy"
-              className="mb-4 h-36 w-full rounded-xl border border-brand-line/70 object-cover"
+              className="mb-4 h-36 w-full rounded-xl object-cover"
             />
             <p className="mb-2 font-display text-3xl leading-none text-brand-accent/70">{String(index + 1).padStart(2, '0')}</p>
             <p className="text-base leading-relaxed text-brand-text">{service.title}</p>

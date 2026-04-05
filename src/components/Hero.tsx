@@ -29,7 +29,7 @@ function Hero() {
             </a>
             <a
               href="#services"
-              className="rounded-xl border border-brand-line px-5 py-3 font-semibold text-brand-text transition hover:border-brand-accent/60"
+              className="rounded-xl bg-brand-surface px-5 py-3 font-semibold text-brand-text transition hover:bg-brand-surfaceAlt"
             >
               Смотреть услуги
             </a>
@@ -40,7 +40,7 @@ function Hero() {
           {stats.map((item, index) => (
             <article
               key={item.label}
-              className="rounded-xl border border-brand-line bg-brand-elevated/80 p-5 shadow-card"
+              className="rounded-xl bg-brand-elevated/80 p-5 shadow-card"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <p className="text-sm uppercase tracking-wide text-brand-muted">{item.label}</p>
